@@ -1,0 +1,49 @@
+REAL ACCOUNT / リアル アカウント Ver.2.0　音楽・効果音
+
+本作用の楽曲と効果音は、下記の録音素材と独自に合成した弦楽器・笛の音を用いて制作しました。
+朝「門を照らす光」　昼「青空の交易港」　夕「斜光の王都」　夜「星図を広げて」　戦闘「白翼の旗」
+効果音は試作「白翼の門」の音源を再編集し、操作・報酬・集中終了等の音を追加しました。
+
+Openverse 公開サンプルカタログ内を検索し、Freesound掲載ページで作者・作品・ライセンスとプレビューURLを照合。
+https://github.com/WordPress/openverse/blob/be2807891209c9daed0e6f6cda423e3061ceba21/sample_data/sample_audio.csv
+変更内容：抜粋、音量・速度・音程・定位・帯域の調整、残響、重ね合わせ、一部逆再生。原作者による推薦を意味しません。
+
+Smach.aiff — AsdfgOrt  /  打撃
+https://freesound.org/people/AsdfgOrt/sounds/509487/
+CC BY 3.0  https://creativecommons.org/licenses/by/3.0/
+
+Lowdrum.aiff — AsdfgOrt  /  低音・衝撃
+https://freesound.org/people/AsdfgOrt/sounds/509488/
+CC BY 3.0  https://creativecommons.org/licenses/by/3.0/
+
+chimes.aiff — aslipasli  /  伴奏・光の粒子・奥義の溜め
+https://freesound.org/people/aslipasli/sounds/511636/
+CC BY 3.0  https://creativecommons.org/licenses/by/3.0/
+
+falling rocks.aiff — AsdfgOrt  /  打楽器・奥義・警告
+https://freesound.org/people/AsdfgOrt/sounds/513285/
+CC BY 3.0  https://creativecommons.org/licenses/by/3.0/
+
+Metal Bell — BennettFilmTeacher  /  ガード・斬撃・奥義の溜め
+https://freesound.org/people/BennettFilmTeacher/sounds/524499/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+Monster roar? — CryaByte  /  翼竜の声
+https://freesound.org/people/CryaByte/sounds/504975/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+d5.m4a — Anonymoose222  /  各楽曲・各種効果音
+https://freesound.org/people/Anonymoose222/sounds/505221/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+frigidwind.m4a — supreme1197  /  風切り音
+https://freesound.org/people/supreme1197/sounds/516679/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+Glass Hit.m4a — thebeigee  /  奥義・レベルアップ
+https://freesound.org/people/thebeigee/sounds/530826/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+Spoon hit Spoon.m4a — thebeigee  /  斬撃・ガード
+https://freesound.org/people/thebeigee/sounds/530832/
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/

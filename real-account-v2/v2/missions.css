@@ -1,0 +1,42 @@
+.ms {overflow-wrap:anywhere;min-width:0}
+.ms .panel>*{min-width:0}
+.ms h2,.ms h3,.ms p{margin:0}
+.ms label{display:grid;gap:7px;font-size:14px}
+.ms :is(input,select,textarea){width:100%;min-width:0;max-width:100%;box-sizing:border-box;font-size:16px}
+.ms textarea{resize:vertical}
+.ms .ms-hero,.ms .ms-watch{background:radial-gradient(ellipse at top right,#33758077,transparent 62%),linear-gradient(140deg,#1b3e61,#0b1d35);border-color:#bb9757}
+.ms-num,.ms-count{font-family:Georgia,"Times New Roman",serif;line-height:1;font-weight:bold;font-size:clamp(21px,7vw,32px);color:#ffe3a1;text-shadow:0 2px 4px #102139}
+.ms-num small{font-size:14px}
+.ms button{min-height:44px}
+.ms .ms-list{padding-block:3px}
+.ms-item,.ms-field{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ms-item{padding:11px 0}
+.ms-item+.ms-item,.ms-log{border-top:1px solid #bfaa7440}
+.ms-item strong{font-size:14px;line-height:1.55}
+.ms-item small,.ms-log small{display:block;margin-top:4px;color:#c4cfe2;font-size:12px}
+.ms-item button,.ms-seal,.ms-log b{flex:none;min-width:60px}
+.ms-seal{display:flex;align-items:center;color:#92e6cd;gap:5px}
+.ms .is-done strong{color:#aac4cf}
+.ms-log{padding-top:9px}
+.ms button svg,.ms h2 svg,.ms b svg{vertical-align:middle}
+.ms-watch{text-align:center}
+.ms-count{display:block;font-size:clamp(47px,16vw,72px);margin-block:12px;font-variant-numeric:tabular-nums}
+.ms-field{display:flex!important;text-align:left}
+.ms-field input{max-width:100px!important;text-align:center}
+.ms .ms-mins{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
+.ms-mins button,.ms-cal button{min-width:0;padding:0;font-size:14px}
+.ms-mins .active,.ms-cal .active{background:#266080;color:#fff0ce;box-shadow:inset 0 0 0 2px #ffdb8c}
+.ms-prize{padding:1rem 0;text-align:center;color:#ffda7c;background:radial-gradient(ellipse closest-side,#ab72284f,transparent)}
+.ms-prize svg{filter:drop-shadow(0 0 12px #fbc76e)}
+.ms-cal,.ms-chart{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));text-align:center;gap:3px}
+.ms-cal button{position:relative;border-color:transparent;background-color:#0e1d3070;min-height:42px}
+.ms-cal button:disabled{opacity:.35}
+.ms-cal .ms-dot::after,.ms-cal .ms-good::after,.ms-cal .ms-off::after{content:"";position:absolute;bottom:3px;left:50%;transform:translateX(-50%);width:5px;height:5px;border-radius:50%;background:#79e1dd}
+.ms-cal .ms-good::after{background:#f8cf73}
+.ms-cal .ms-off::after{content:"休";font-size:9px;line-height:1;width:auto;height:auto;background:none;color:#bac8d7}
+.ms-move{width:44px;font-size:22px}
+.ms-chart{align-items:end;font-size:clamp(9px,2.8vw,12px);font-variant-numeric:tabular-nums}
+.ms-chart i{display:block;margin:4px auto;background:linear-gradient(#ffe9ad,#469eab);border-radius:4px 4px 0 0;width:55%}
+.ms-journal{white-space:pre-wrap;padding:10px;border-left:2px solid #d0a663;background:#080e205c}
+.ms summary{cursor:pointer;padding:4px 0}
+.ms .ms-graph {width:100%;height:auto;display:block}
